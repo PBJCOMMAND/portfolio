@@ -1,0 +1,42 @@
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.title {
+  font-size: clamp(3rem, 12vw, 10rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.highlight {
+  color: #1a5c3a;
+}
+
+.tagline {
+  margin-top: 2rem;
+  font-size: 1.125rem;
+  max-width: 400px;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 60vh;
+    padding: 2rem 1.5rem;
+  }
+
+  .tagline {
+    font-size: 1rem;
+  }
+}
